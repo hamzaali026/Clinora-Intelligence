@@ -73,7 +73,7 @@ pyspark>=4.0.0
 msgpack>=1.0.5
 great-expectations>=0.18.0
 faker>=24.0.0
-scipy>=1.11.0
+scipy>=1.18.1
 scikit-learn
 
 stripe>=10.1.0
